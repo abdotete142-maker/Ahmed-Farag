@@ -1,0 +1,1185 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>احمد فرج - مهندس معماري</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">احمد فرج</span>
+                <span class="logo-subtitle">مهندس معماري</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link">الرئيسية</a>
+                <a href="#about" class="nav-link">نبذة عني</a>
+                <a href="#services" class="nav-link">خدماتي</a>
+                <a href="#portfolio" class="nav-link">أعمالي</a>
+                <a href="#contact" class="nav-link">تواصل معي</a>
+            </div>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="تبديل الوضع المظلم">
+                    <i class="fas fa-moon" id="themeIcon"></i>
+                </button>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="title-main">احمد فرج</span>
+                    <span class="title-subtitle">لأعمال الجبس والديكور</span>
+                </h1>
+                <p class="hero-description">
+                بيوت نور , اسقف , تصميم احدث القوالب الجبسية
+                    <br>
+                    خبرة واسعة في التصميم المعماري والتخطيط العمراني
+                </p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="150">0</span>
+                        <span class="stat-label">مشروع منجز</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="15">0</span>
+                        <span class="stat-label">سنة خبرة</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="98">0</span>
+                        <span class="stat-label">% رضا العملاء</span>
+                    </div>
+                </div>
+                <div class="hero-actions">
+                    <a href="#portfolio" class="btn btn-primary">
+                        <span>استعرض أعمالي</span>
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <span>تواصل معي</span>
+                        <i class="fas fa-phone"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>اكتشف المزيد</span>
+            <div class="scroll-arrow">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag text-white">نبذة عني</span>
+                <h2 class="section-title">رؤية معمارية متميزة</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-description">
+                        مهندس معماري بخبرة تزيد عن 15 عاماً في مجال التصميم المعماري والتخطيط العمراني.
+                        أؤمن بأن العمارة هي فن يجمع بين الجمال والوظيفة، وأسعى دائماً لتقديم حلول معمارية
+                        مبتكرة تلبي احتياجات العملاء وتتناسب مع البيئة المحيطة.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-drafting-compass"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>تصميم معماري متميز</h4>
+                                <p>تصاميم مبتكرة تجمع بين الأصالة والحداثة</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-city"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>تخطيط عمراني شامل</h4>
+                                <p>حلول متكاملة للمشاريع السكنية والتجارية</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>عمارة مستدامة</h4>
+                                <p>تصاميم صديقة للبيئة وموفرة للطاقة</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-frame">
+                        <img src="Ahmed.jpeg" alt="احمد فرج - مهندس معماري" class="about-photo">
+                        <div class="image-overlay">
+                            <div class="overlay-content">
+                                <i class="fas fa-award"></i>
+                                <span>مهندس معماري محترف</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">خدماتي</span>
+                <h2 class="section-title">خدمات معمارية متكاملة</h2>
+                <p class="section-description">أقدم مجموعة شاملة من الخدمات المعمارية والاستشارية</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>التصميم المعماري</h3>
+                    <p>تصميم المباني السكنية والتجارية والإدارية بأحدث المعايير العالمية</p>
+                    <ul class="service-features">
+                        <li>تصميم المساقط الأفقية</li>
+                        <li>الواجهات المعمارية</li>
+                        <li>التفاصيل الإنشائية</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-map"></i>
+                    </div>
+                    <h3>التخطيط العمراني</h3>
+                    <p>تخطيط وتطوير المناطق السكنية والتجارية والمشاريع العمرانية الكبرى</p>
+                    <ul class="service-features">
+                        <li>المخططات العامة</li>
+                        <li>دراسات الجدوى</li>
+                        <li>التطوير العقاري</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>الإشراف على التنفيذ</h3>
+                    <p>متابعة وإشراف كامل على تنفيذ المشاريع لضمان الجودة والالتزام بالمواصفات</p>
+                    <ul class="service-features">
+                        <li>إشراف ميداني</li>
+                        <li>مراقبة الجودة</li>
+                        <li>إدارة المشاريع</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <h3>النمذجة ثلاثية الأبعاد</h3>
+                    <p>إنشاء نماذج ثلاثية الأبعاد واقعية للمشاريع لتسهيل فهم التصميم</p>
+                    <ul class="service-features">
+                        <li>التصور المعماري</li>
+                        <li>الجولات الافتراضية</li>
+                        <li>العروض التقديمية</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-roller"></i>
+                    </div>
+                    <h3>أعمال الجبس والديكور</h3>
+                    <p>تصميم وتنفيذ أعمال الجبس والديكورات الداخلية بأحدث التقنيات والتصاميم</p>
+                    <ul class="service-features">
+                        <li>أسقف جبسية معلقة</li>
+                        <li>جبس بورد مودرن</li>
+                        <li>إضاءة مدمجة</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">أعمالي</span>
+                <h2 class="section-title">معرض المشاريع المعمارية</h2>
+                <p class="section-description">مجموعة مختارة من أفضل المشاريع التي تم تصميمها وتنفيذها</p>
+            </div>
+            
+            <!-- Portfolio Filter -->
+            <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all">
+                    <span>جميع المشاريع</span>
+                    <div class="filter-indicator"></div>
+                </button>
+                <button class="filter-btn" data-filter="residential">
+                    <span>سكني</span>
+                    <div class="filter-indicator"></div>
+                </button>
+                <button class="filter-btn" data-filter="commercial">
+                    <span>تجاري</span>
+                    <div class="filter-indicator"></div>
+                </button>
+                <button class="filter-btn" data-filter="public">
+                    <span>عام</span>
+                    <div class="filter-indicator"></div>
+                </button>
+                <button class="filter-btn" data-filter="gypsum">
+                    <span>الجبس</span>
+                    <div class="filter-indicator"></div>
+                </button>
+            </div>
+
+          
+            <div class="portfolio-grid">
+          
+                <div class="portfolio-item" data-category="residential">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <img src="WhatsApp Image 2026-02-16 at 7.37.31 PM (1).jpeg" alt="مشروع سكني" loading="lazy">
+                            <div class="image-overlay"></div>
+                        </div>
+                        <div class="portfolio-content">
+                            <div class="project-category">مشروع سكني</div>
+                            <h4 class="project-title">سقف غرفة نوم</h4>
+                            <p class="project-description">تصميم عصري يجمع بين الراحة والأناقة مع مراعاة المعايير البيئية</p>
+                            <div class="project-meta">
+                                <span class="project-year">2018</span>
+                                <span class="project-location">الإسكندرية</span>
+                            </div>
+                        </div>
+                        <div class="portfolio-actions">
+                            <button class="action-btn view-btn" onclick="openLightbox('WhatsApp Image 2026-02-16 at 7.37.31 PM (1).jpeg')" title="عرض الصورة">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="action-btn zoom-btn" onclick="openLightbox('WhatsApp Image 2026-02-16 at 7.37.31 PM (1).jpeg')" title="تكبير">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+           
+                <div class="portfolio-item" data-category="commercial">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <img src="WhatsApp Image 2026-02-16 at 7.37.30 PM.jpeg" alt="مشروع تجاري" loading="lazy">
+                            <div class="image-overlay"></div>
+                        </div>
+                        <div class="portfolio-content">
+                            <div class="project-category">مشروع سقف دفن جبسى بالكامل</div>
+                            <h4 class="project-title">بيت نور (دفن)</h4>
+                            <p class="project-description">تصميم يلبي احتياجات التسوق الحديثة مع مساحات واسعة ومريحة</p>
+                            <div class="project-meta">
+                                <span class="project-year">2010</span>
+                                <span class="project-location">الإسكندرية</span>
+                            </div>
+                        </div>
+                        <div class="portfolio-actions">
+                            <button class="action-btn view-btn" onclick="openLightbox('WhatsApp Image 2026-02-16 at 7.37.30 PM.jpeg')" title="عرض الصورة">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="action-btn zoom-btn" onclick="openLightbox('WhatsApp Image 2026-02-16 at 7.37.30 PM.jpeg')" title="تكبير">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+               
+                <div class="portfolio-item" data-category="residential">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <img src="WhatsApp Image 2026-02-16 at 7.37.31 PM.jpeg" alt="فيلا سكنية" loading="lazy">
+                            <div class="image-overlay"></div>
+                        </div>
+                        <div class="portfolio-content">
+                            <div class="project-category"> سكنية</div>
+                            <h4 class="project-title">فيلا سكنية راقية</h4>
+                            <p class="project-description">تصميم معاصر بلمسة كلاسيكية يوفر الخصوصية والراحة</p>
+                            <div class="project-meta">
+                                <span class="project-year">2010</span>
+                                <span class="project-location">الإسكندرية</span>
+                            </div>
+                        </div>
+                        <div class="portfolio-actions">
+                            <button class="action-btn view-btn" onclick="openLightbox('WhatsApp Image 2026-02-16 at 7.37.31 PM.jpeg.jpg')" title="عرض الصورة">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="action-btn zoom-btn" onclick="openLightbox('WhatsApp Image 2026-02-16 at 7.37.31 PM.jpeg.jpg')" title="تكبير">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+               
+                <div class="portfolio-item" data-category="public">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <img src="WhatsApp Image 2026-02-16 at 7.37.30 PM (1).jpeg" alt="مبنى إداري" loading="lazy">
+                            <div class="image-overlay"></div>
+                        </div>
+                        <div class="portfolio-content">
+                            <div class="project-category"> سقف دفن كامل جبس بلدى</div>
+                            <h4 class="project-title">مبنى إداري حديث</h4>
+                            <p class="project-description">تصميم وظيفي بمعايير عالمية يوفر بيئة عمل مثالية</p>
+                            <div class="project-meta">
+                                <span class="project-year">2010</span>
+                                <span class="project-location">الإسكندرية</span>
+                            </div>
+                        </div>
+                        <div class="portfolio-actions">
+                            <button class="action-btn view-btn" onclick="openLightbox('WhatsApp Image 2026-02-16 at 7.37.30 PM (1).jpeg')" title="عرض الصورة">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="action-btn zoom-btn" onclick="openLightbox('WhatsApp Image 2026-02-16 at 7.37.30 PM (1).jpeg')" title="تكبير">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="portfolio-item" data-category="residential">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <img src="WhatsApp Image 2026-02-16 at 7.53.43 PM.jpeg" alt="مشروع سكني" loading="lazy">
+                            <div class="image-overlay"></div>
+                        </div>
+                        <div class="portfolio-content">
+                            <div class="project-category"> سقف بورد</div>
+                            <h4 class="project-title">  دوران جبس بورد متكامل</h4>
+                            <p class="project-description">حلول سكنية مبتكرة ومريحة مع مرافق متنوعة</p>
+                            <div class="project-meta">
+                                <span class="project-year">2010</span>
+                                <span class="project-location">الإسكندرية</span>
+                            </div>
+                        </div>
+                        <div class="portfolio-actions">
+                            <button class="action-btn view-btn" onclick="openLightbox('WhatsApp Image 2026-02-16 at 7.53.43 PM.jpeg')" title="عرض الصورة">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="action-btn zoom-btn" onclick="openLightbox('WhatsApp Image 2026-02-16 at 7.53.43 PM.jpeg325')" title="تكبير">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="portfolio-item" data-category="commercial">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <img src="WhatsApp Image 2026-02-16 at 8.37.01 PM.jpeg" alt="مشروع تجاري" loading="lazy">
+                            <div class="image-overlay"></div>
+                        </div>
+                        <div class="portfolio-content">
+                            <div class="project-category">مشروع تجاري</div>
+                            <h4 class="project-title">مجمع تجاري وإداري</h4>
+                            <p class="project-description">تصميم متعدد الاستخدامات يجمع بين التجارة والإدارة</p>
+                            <div class="project-meta">
+                                <span class="project-year">2024</span>
+                                <span class="project-location">الإسكندرية</span>
+                            </div>
+                        </div>
+                        <div class="portfolio-actions">
+                            <button class="action-btn view-btn" onclick="openLightbox('WhatsApp Image 2026-02-16 at 8.37.01 PM.jpeg')" title="عرض الصورة">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="action-btn zoom-btn" onclick="openLightbox('WhatsApp Image 2026-02-16 at 8.37.01 PM.jpeg')" title="تكبير">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gypsum Project 1 -->
+                <div class="portfolio-item" data-category="gypsum">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <img src="WhatsApp Image 2026-02-16 at 8.36.58 PM.jpeg" alt="أعمال الجبس" loading="lazy">
+                            <div class="image-overlay"></div>
+                        </div>
+                        <div class="portfolio-content">
+                            <div class="project-category">أعمال الجبس</div>
+                            <h4 class="project-title">تصميم جبس معاصر</h4>
+                            <p class="project-description">أعمال جبس فنية بتصاميم عصرية وإضاءة مدمجة</p>
+                            <div class="project-meta">
+                                <span class="project-year">2016</span>
+                                <span class="project-location">الإسكندرية</span>
+                            </div>
+                        </div>
+                        <div class="portfolio-actions">
+                            <button class="action-btn view-btn" onclick="openLightbox('WhatsApp Image 2026-02-16 at 8.36.58 PM.jpeg')" title="عرض الصورة">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="action-btn zoom-btn" onclick="openLightbox('WhatsApp Image 2026-02-16 at 8.36.58 PM.jpeg')" title="تكبير">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gypsum Project 2 -->
+                <div class="portfolio-item" data-category="gypsum">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <img src="board.jpeg" alt="أعمال الجبس" loading="lazy">
+                            <div class="image-overlay"></div>
+                        </div>
+                        <div class="portfolio-content">
+                            <div class="project-category">أعمال الجبس</div>
+                            <h4 class="project-title">جبس بورد مودرن</h4>
+                            <p class="project-description">تصاميم جبس بورد حديثة مع إضاءة LED مخفية</p>
+                            <div class="project-meta">
+                                <span class="project-year">2021</span>
+                                <span class="project-location">الإسكندرية</span>
+                            </div>
+                        </div>
+                        <div class="portfolio-actions">
+                            <button class="action-btn view-btn" onclick="openLightbox('board.jpeg')" title="عرض الصورة">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="action-btn zoom-btn" onclick="openLightbox('board.jpeg')" title="تكبير">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gypsum Project 3 -->
+                <div class="portfolio-item" data-category="gypsum">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <img src="WhatsApp Image 2026-02-16 at 8.37.02 PM (1).jpeg" alt="أعمال الجبس" loading="lazy">
+                            <div class="image-overlay"></div>
+                        </div>
+                        <div class="portfolio-content">
+                            <div class="project-category">أعمال الجبس</div>
+                            <h4 class="project-title">أسقف جبسية فاخرة</h4>
+                            <p class="project-description">أسقف جبسية معلقة بتصاميم كلاسيكية وحديثة</p>
+                            <div class="project-meta">
+                                <span class="project-year">2010</span>
+                                <span class="project-location">الإسكندرية</span>
+                            </div>
+                        </div>
+                        <div class="portfolio-actions">
+                            <button class="action-btn view-btn" onclick="openLightbox('WhatsApp Image 2026-02-16 at 8.37.02 PM (1).jpeg')" title="عرض الصورة">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="action-btn zoom-btn" onclick="openLightbox('WhatsApp Image 2026-02-16 at 8.37.02 PM (1).jpeg')" title="تكبير">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">تواصل معي</span>
+                <h2 class="section-title">لنبدأ مشروعك القادم</h2>
+                <p class="section-description">أتطلع للعمل معك على تحقيق رؤيتك المعمارية</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="method-info">
+                                <h4>الهاتف</h4>
+                                <a href="tel:+201227640939">01227640939</a>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="method-info">
+                                <h4>البريد الإلكتروني</h4>
+                                <a href="mailto:abdotete142@gmail.com">abdotete142@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="method-info">
+                                <h4>العنوان</h4>
+                                <span>الإسكندرية، مصر</span>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="method-info">
+                                <h4>واتساب</h4>
+                                <a href="https://wa.me/201227640939">01227640939</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/share/1Ka23YmQfv/" class="social-link">
+                            <i class="fab fa-facebook"></i> 
+                        </a> 
+                        
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">الاسم *</label>
+                                <input type="text" id="name" name="name" required>
+                                <span class="error-message" id="nameError"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">البريد الإلكتروني *</label>
+                                <input type="email" id="email" name="email" required>
+                                <span class="error-message" id="emailError"></span>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">رقم الهاتف</label>
+                            <input type="tel" id="phone" name="phone">
+                            <span class="error-message" id="phoneError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="project-type">نوع المشروع</label>
+                            <select id="project-type" name="project_type">
+                                <option value="">اختر نوع المشروع</option>
+                                <option value="residential">مشروع سكني</option>
+                                <option value="commercial">مشروع تجاري</option>
+                                <option value="public">مشروع عام</option>
+                                <option value="renovation">تجديد وترميم</option>
+                                <option value="consultation">استشارة معمارية</option>
+                                <option value="other">أخرى</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">تفاصيل المشروع *</label>
+                            <textarea id="message" name="message" rows="5" placeholder="اكتب تفاصيل مشروعك والمتطلبات الخاصة..." required></textarea>
+                            <span class="error-message" id="messageError"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                            <span class="btn-text" id="btnText">إرسال الرسالة</span>
+                            <i class="fas fa-paper-plane btn-icon" id="btnIcon"></i>
+                        </button>
+                        <div class="form-messages">
+                            <div class="success-message" id="successMessage">
+                                <i class="fas fa-check-circle"></i>
+                                <span>تم إرسال رسالتك بنجاح! سأتواصل معك قريباً.</span>
+                            </div>
+                            <div class="error-message-general" id="errorMessage">
+                                <i class="fas fa-exclamation-circle"></i>
+                                <span>فشل في إرسال الرسالة. يرجى المحاولة مرة أخرى أو التواصل مباشرة.</span>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <div class="footer-logo">
+                        <span class="logo-text">احمد فرج</span>
+                        <span class="logo-subtitle">مهندس معماري</span>
+                    </div>
+                    <p>مهندس معماري محترف متخصص في التصميم المعماري والتخطيط العمراني بخبرة تزيد عن 15 عاماً.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-section">
+                        <h4>الروابط السريعة</h4>
+                        <ul>
+                            <li><a href="#about">نبذة عني</a></li>
+                            <li><a href="#services">خدماتي</a></li>
+                            <li><a href="#portfolio">أعمالي</a></li>
+                            <li><a href="#contact">تواصل معي</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h4>الخدمات</h4>
+                        <ul>
+                            <li><a href="#">التصميم المعماري</a></li>
+                            <li><a href="#">التخطيط العمراني</a></li>
+                            <li><a href="#">الإشراف على التنفيذ</a></li>
+                            <li><a href="#">الاستشارات المعمارية</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 احمد فرج - مهندس معماري. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+            <img id="lightbox-image" src="" alt="">
+            <div class="lightbox-nav">
+                <button class="lightbox-prev" onclick="prevImage()">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+                <button class="lightbox-next" onclick="nextImage()">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // All project images
+        const allImages = [
+            '1007_2013.jpg', '17733_2010.jpg', '17404_2010.jpg', '17413_2010.jpg', '17434_2010.jpg',
+            '17443_2010.jpg', '17454_2010.jpg', '17463_2010.jpg', '17473_2010.jpg', '17483_2010.jpg',
+            '17503_2010.jpg', '17513_2010.jpg', '17523_2010.jpg', '17533_2010.jpg', '17543_2010.jpg',
+            '17553_2010.jpg', '17563_2010.jpg', '17573_2010.jpg', '17583_2010.jpg', '17593_2010.jpg',
+            '17603_2010.jpg', '17613_2010.jpg', '17623_2010.jpg', '17633_2010.jpg', '17643_2010.jpg',
+            '17653_2010.jpg', '17663_2010.jpg', '17673_2010.jpg', '17683_2010.jpg', '17693_2010.jpg',
+            '17703_2010.jpg', '17713_2010.jpg', '17723_2010.jpg', '17743_2010.jpg', '17753_2010.jpg',
+            '17763_2010.jpg', '17773_2010.jpg', '17783_2010.jpg', '17793_2010.jpg', '17803_2010.jpg',
+            '17813_2010.jpg', '17823_2010.jpg', '17833_2010.jpg', '17843_2010.jpg', '17853_2010.jpg',
+            '17863_2010.jpg', '17873_2010.jpg', '17883_2010.jpg', '17893_2010.jpg', '17903_2010.jpg',
+            '17913_2010.jpg', '17923_2010.jpg', '17933_2010.jpg', '17943_2010.jpg', '17953_2010.jpg',
+            '17963_2010.jpg', '17973_2010.jpg', '17983_2010.jpg', '17993_2010.jpg', '18003_2010.jpg',
+            '18013_2010.jpg', '18023_2010.jpg', '18033_2010.jpg', '18043_2010.jpg', '18053_2010.jpg',
+            '18063_2010.jpg', '18073_2010.jpg', '18083_2010.jpg', '18093_2010.jpg', '18103_2010.jpg',
+            '18113_2010.jpg', '18123_2010.jpg', '18133_2010.jpg', '18143_2010.jpg', '18153_2010.jpg',
+            '18163_2010.jpg', '18173_2010.jpg', '18183_2010.jpg', '18193_2010.jpg', '18203_2010.jpg',
+            '18213_2010.jpg', '18223_2010.jpg', '18233_2010.jpg', '18243_2010.jpg', '18253_2010.jpg',
+            '18263_2010.jpg', '18273_2010.jpg', '18283_2010.jpg', '18293_2010.jpg', '18303_2010.jpg',
+            '18313_2010.jpg', '18323_2010.jpg', '18333_2010.jpg', '18343_2010.jpg', '18353_2010.jpg',
+            '18363_2010.jpg', '18373_2010.jpg', '18383_2010.jpg', '18393_2010.jpg', '18403_2010.jpg',
+            '18413_2010.jpg', '18423_2010.jpg', '18433_2010.jpg', '18443_2010.jpg', '18453_2010.jpg',
+            '18463_2010.jpg', '18473_2010.jpg', '18483_2010.jpg', '18493_2010.jpg', '18503_2010.jpg',
+            '18513_2010.jpg', '18523_2010.jpg', '18533_2010.jpg', '18543_2010.jpg', '18553_2010.jpg',
+            '18563_2010.jpg', '18573_2010.jpg', '18583_2010.jpg', '18593_2010.jpg', '18603_2010.jpg',
+            '18613_2010.jpg', '18623_2010.jpg', '18633_2010.jpg', '18643_2010.jpg', '18653_2010.jpg',
+            '18663_2010.jpg', '18673_2010.jpg', '18683_2010.jpg', '18693_2010.jpg', '18703_2010.jpg',
+            '18713_2010.jpg', '18723_2010.jpg', '18733_2010.jpg', '18743_2010.jpg', '18753_2010.jpg',
+            '18763_2010.jpg', '18773_2010.jpg', '18783_2010.jpg', '18793_2010.jpg', '18803_2010.jpg',
+            '18813_2010.jpg', '18823_2010.jpg', '18833_2010.jpg', '18843_2010.jpg', '18853_2010.jpg',
+            '18863_2010.jpg', '18873_2010.jpg', '18883_2010.jpg', '18893_2010.jpg', '18903_2010.jpg',
+            '18913_2010.jpg', '18923_2010.jpg', '18933_2010.jpg'
+        ];
+
+        let currentImageIndex = 0;
+        let loadedProjects = 6;
+
+        // Theme Toggle Functionality
+        const themeToggle = document.getElementById('themeToggle');
+        const themeIcon = document.getElementById('themeIcon');
+        const body = document.body;
+
+        // Check for saved theme preference or default to light mode
+        const currentTheme = localStorage.getItem('theme') || 'light';
+        body.setAttribute('data-theme', currentTheme);
+        updateThemeIcon(currentTheme);
+
+        themeToggle.addEventListener('click', () => {
+            const currentTheme = body.getAttribute('data-theme');
+            const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+            
+            body.setAttribute('data-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+            updateThemeIcon(newTheme);
+        });
+
+        function updateThemeIcon(theme) {
+            if (theme === 'dark') {
+                themeIcon.className = 'fas fa-sun';
+                themeToggle.setAttribute('aria-label', 'تبديل الوضع المضيء');
+            } else {
+                themeIcon.className = 'fas fa-moon';
+                themeToggle.setAttribute('aria-label', 'تبديل الوضع المظلم');
+            }
+        }
+
+        // Enhanced Navigation functionality with smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    // Calculate offset for fixed navbar
+                    const navbarHeight = document.querySelector('.navbar').offsetHeight;
+                    const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - navbarHeight;
+                    
+                    // Smooth scroll with custom easing
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    hamburger.classList.remove('active');
+                    navMenu.classList.remove('active');
+                }
+            });
+        });
+
+        // Mobile menu toggle
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('active');
+                navMenu.classList.remove('active');
+            });
+        });
+
+        // Enhanced Navbar scroll effect with parallax
+        let lastScrollTop = 0;
+        let ticking = false;
+        
+        window.addEventListener('scroll', () => {
+            if (!ticking) {
+                window.requestAnimationFrame(() => {
+                    const navbar = document.querySelector('.navbar');
+                    const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+                    
+                    // Add/remove scrolled class
+                    if (scrollTop > 100) {
+                        navbar.classList.add('scrolled');
+                    } else {
+                        navbar.classList.remove('scrolled');
+                    }
+                    
+                    // Subtle parallax effect for hero background
+                    const heroBackground = document.querySelector('.hero-background');
+                    if (heroBackground && scrollTop < window.innerHeight) {
+                        const parallaxSpeed = 0.5;
+                        heroBackground.style.transform = `translateY(${scrollTop * parallaxSpeed}px)`;
+                    }
+                    
+                    // Reveal animations on scroll
+                    const reveals = document.querySelectorAll('.portfolio-item, .contact-method');
+                    reveals.forEach(element => {
+                        const elementTop = element.getBoundingClientRect().top;
+                        const elementVisible = 150;
+                        
+                        if (elementTop < window.innerHeight - elementVisible) {
+                            element.classList.add('animate');
+                        }
+                    });
+                    
+                    lastScrollTop = scrollTop;
+                    ticking = false;
+                });
+                
+                ticking = true;
+            }
+        });
+
+        // Animated counter for stats - Enhanced version
+        function animateCounter(element, target, duration = 2000) {
+            // Check if already animated
+            if (element.dataset.animated === 'true') {
+                return;
+            }
+            element.dataset.animated = 'true';
+            
+            let start = 0;
+            const increment = target / (duration / 16);
+            const startTime = performance.now();
+            
+            function updateCounter(currentTime) {
+                const elapsed = currentTime - startTime;
+                const progress = Math.min(elapsed / duration, 1);
+                
+                start = progress * target;
+                
+                if (progress < 1) {
+                    element.textContent = Math.floor(start);
+                    requestAnimationFrame(updateCounter);
+                } else {
+                    element.textContent = target;
+                }
+            }
+            requestAnimationFrame(updateCounter);
+        }
+        
+        // Start counter animation immediately when page loads
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                document.querySelectorAll('.stat-number').forEach(stat => {
+                    const target = parseInt(stat.getAttribute('data-target'));
+                    animateCounter(stat, target);
+                });
+            }, 500); // Small delay for better effect
+        });
+
+        // Portfolio filter functionality with enhanced animations
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const portfolioItems = document.querySelectorAll('.portfolio-item');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active class from all buttons
+                filterBtns.forEach(b => b.classList.remove('active'));
+                // Add active class to clicked button
+                btn.classList.add('active');
+
+                const filter = btn.getAttribute('data-filter');
+
+                portfolioItems.forEach((item, index) => {
+                    const category = item.getAttribute('data-category');
+                    
+                    if (filter === 'all' || category === filter) {
+                        // Show item with staggered animation
+                        setTimeout(() => {
+                            item.classList.remove('filter-out');
+                            item.classList.add('filter-in');
+                            item.style.display = 'block';
+                        }, index * 100);
+                    } else {
+                        // Hide item
+                        item.classList.remove('filter-in');
+                        item.classList.add('filter-out');
+                        setTimeout(() => {
+                            item.style.display = 'none';
+                        }, 300);
+                    }
+                });
+            });
+        });
+
+        // Add ripple effect to load more button
+        document.querySelector('.load-more-btn').addEventListener('click', function(e) {
+            const ripple = this.querySelector('.btn-ripple');
+            const rect = this.getBoundingClientRect();
+            const size = Math.max(rect.width, rect.height);
+            const x = e.clientX - rect.left - size / 2;
+            const y = e.clientY - rect.top - size / 2;
+            
+            ripple.style.width = ripple.style.height = size + 'px';
+            ripple.style.left = x + 'px';
+            ripple.style.top = y + 'px';
+            
+            ripple.classList.add('animate');
+            setTimeout(() => ripple.classList.remove('animate'), 600);
+        });
+
+        // Lightbox functionality
+        function openLightbox(imageSrc) {
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImage = document.getElementById('lightbox-image');
+            
+            currentImageIndex = allImages.indexOf(imageSrc);
+            lightboxImage.src = imageSrc;
+            lightbox.style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            const lightbox = document.getElementById('lightbox');
+            lightbox.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        function nextImage() {
+            currentImageIndex = (currentImageIndex + 1) % allImages.length;
+            document.getElementById('lightbox-image').src = allImages[currentImageIndex];
+        }
+
+        function prevImage() {
+            currentImageIndex = (currentImageIndex - 1 + allImages.length) % allImages.length;
+            document.getElementById('lightbox-image').src = allImages[currentImageIndex];
+        }
+
+        // Load more projects functionality
+        function loadMoreProjects() {
+            const portfolioGrid = document.querySelector('.portfolio-grid');
+            const loadMoreBtn = document.querySelector('.load-more-btn');
+            
+            const categories = ['residential', 'commercial', 'public', 'gypsum'];
+            const projectTitles = [
+                'مشروع سكني متميز', 'مجمع تجاري حديث', 'مبنى إداري راقي', 'فيلا عصرية',
+                'مركز تسوق متطور', 'مجمع سكني فاخر', 'مكاتب إدارية', 'مشروع سكني متكامل',
+                'تصميم جبس معاصر', 'جبس بورد مودرن', 'أسقف جبسية فاخرة', 'ديكورات جبسية'
+            ];
+
+            for (let i = 0; i < 8 && loadedProjects < allImages.length; i++) {
+                const projectDiv = document.createElement('div');
+                projectDiv.className = 'portfolio-item';
+                const randomCategory = categories[Math.floor(Math.random() * categories.length)];
+                projectDiv.setAttribute('data-category', randomCategory);
+                
+                const randomTitle = projectTitles[Math.floor(Math.random() * projectTitles.length)];
+                const categoryName = randomCategory === 'gypsum' ? 'أعمال الجبس' : 
+                                   randomCategory === 'residential' ? 'مشروع سكني' :
+                                   randomCategory === 'commercial' ? 'مشروع تجاري' : 'مشروع عام';
+                
+                projectDiv.innerHTML = `
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <img src="${allImages[loadedProjects]}" alt="${randomTitle}" loading="lazy">
+                            <div class="image-overlay"></div>
+                        </div>
+                        <div class="portfolio-content">
+                            <div class="project-category">${categoryName}</div>
+                            <h4 class="project-title">${randomTitle}</h4>
+                            <p class="project-description">تصميم معماري متميز ومبتكر</p>
+                            <div class="project-meta">
+                                <span class="project-year">2010</span>
+                                <span class="project-location">الإسكندرية</span>
+                            </div>
+                        </div>
+                        <div class="portfolio-actions">
+                            <button class="action-btn view-btn" onclick="openLightbox('${allImages[loadedProjects]}')" title="عرض الصورة">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <button class="action-btn zoom-btn" onclick="openLightbox('${allImages[loadedProjects]}')" title="تكبير">
+                                <i class="fas fa-search-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                `;
+                
+                portfolioGrid.insertBefore(projectDiv, document.querySelector('.load-more-container'));
+                loadedProjects++;
+            }
+
+            if (loadedProjects >= allImages.length) {
+                loadMoreBtn.style.display = 'none';
+            }
+        }
+
+        // Enhanced Intersection Observer for smooth animations
+        const observerOptions = {
+            threshold: 0.15, // Trigger when 15% visible
+            rootMargin: '0px 0px -100px 0px' // Start animation earlier
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    // Add smooth animation class
+                    setTimeout(() => {
+                        entry.target.classList.add('animate');
+                    }, 50); // Small delay for smoother effect
+                }
+            });
+        }, observerOptions);
+
+        // Observe elements for animation with enhanced detection
+        document.querySelectorAll('.portfolio-item, .contact, .section-header').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Form validation and submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const projectType = document.getElementById('project-type').value;
+            const message = document.getElementById('message').value.trim();
+            
+            // Clear previous error messages
+            document.querySelectorAll('.error-message').forEach(error => {
+                error.style.display = 'none';
+                error.textContent = '';
+            });
+            
+            // Hide previous success/error messages
+            document.getElementById('successMessage').style.display = 'none';
+            document.getElementById('errorMessage').style.display = 'none';
+            
+            let hasErrors = false;
+            
+            // Enhanced validation
+            if (name.length < 2) {
+                showError('nameError', 'الاسم مطلوب ويجب أن يحتوي على حرفين على الأقل');
+                hasErrors = true;
+            } else if (!/^[\u0600-\u06FFa-zA-Z\s]+$/.test(name)) {
+                showError('nameError', 'الاسم يجب أن يحتوي على أحرف عربية أو إنجليزية فقط');
+                hasErrors = true;
+            }
+            
+            const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+            if (!email) {
+                showError('emailError', 'البريد الإلكتروني مطلوب');
+                hasErrors = true;
+            } else if (!emailRegex.test(email)) {
+                showError('emailError', 'يرجى إدخال بريد إلكتروني صحيح (مثال: user@example.com)');
+                hasErrors = true;
+            }
+            
+            if (phone && !/^[\d\s\+\-\(\)]+$/.test(phone)) {
+                showError('phoneError', 'رقم الهاتف يجب أن يحتوي على أرقام فقط');
+                hasErrors = true;
+            }
+            
+            if (message.length < 10) {
+                showError('messageError', 'الرسالة مطلوبة ويجب أن تحتوي على 10 أحرف على الأقل');
+                hasErrors = true;
+            } else if (message.length > 1000) {
+                showError('messageError', 'الرسالة طويلة جداً، يرجى تقليلها إلى أقل من 1000 حرف');
+                hasErrors = true;
+            }
+            
+            if (hasErrors) {
+                return;
+            }
+            
+            // Show loading state
+            const submitBtn = document.getElementById('submitBtn');
+            const btnText = document.getElementById('btnText');
+            const btnIcon = document.getElementById('btnIcon');
+            
+            submitBtn.disabled = true;
+            btnText.textContent = 'جاري الإرسال...';
+            btnIcon.className = 'fas fa-spinner fa-spin btn-icon';
+            
+            // EmailJS configuration - using your working setup
+            const serviceID = 'service_z0rrddd';
+            const templateID = 'template_kk0qj8c';
+            const publicKey = 'QDSXBXp0ulRypL9ha';
+            
+            // Initialize EmailJS
+            emailjs.init(publicKey);
+            
+            // Prepare template parameters with proper structure
+            const templateParams = {
+                // Visitor information (will appear in email body)
+                visitor_name: name,
+                visitor_email: email,
+                visitor_phone: phone || 'غير محدد',
+                visitor_project_type: projectType || 'غير محدد',
+                visitor_message: message,
+                
+                // Your information (recipient)
+                to_name: 'احمد فرج',
+                to_email: 'abdotete142@gmail.com',
+                
+                // Reply-to field (so you can reply directly to visitor)
+                reply_to: email,
+                
+                // Additional info
+                submission_date: new Date().toLocaleDateString('ar-EG', {
+                    year: 'numeric',
+                    month: 'long',
+                    day: 'numeric',
+                    hour: '2-digit',
+                    minute: '2-digit'
+                }),
+                
+                // Subject line components
+                subject_project_type: projectType || 'استفسار عام'
+            };
+            
+            // Send email
+            emailjs.send(serviceID, templateID, templateParams)
+                .then(function(response) {
+                    console.log('SUCCESS!', response.status, response.text);
+                    
+                    // Show success message
+                    document.getElementById('successMessage').style.display = 'flex';
+                    document.getElementById('errorMessage').style.display = 'none';
+                    
+                    // Reset form
+                    document.getElementById('contactForm').reset();
+                    
+                    // Hide success message after 8 seconds
+                    setTimeout(() => {
+                        document.getElementById('successMessage').style.display = 'none';
+                    }, 8000);
+                    
+                }, function(error) {
+                    console.log('FAILED...', error);
+                    
+                    // Show detailed error message
+                    const errorMsg = document.getElementById('errorMessage');
+                    const errorText = errorMsg.querySelector('span');
+                    
+                    if (error.status === 422) {
+                        errorText.textContent = 'خطأ في البيانات المرسلة. يرجى التحقق من صحة المعلومات.';
+                    } else if (error.status === 400) {
+                        errorText.textContent = 'خطأ في الطلب. يرجى المحاولة مرة أخرى.';
+                    } else {
+                        errorText.textContent = 'فشل في إرسال الرسالة. يرجى التحقق من اتصال الإنترنت والمحاولة مرة أخرى.';
+                    }
+                    
+                    errorMsg.style.display = 'flex';
+                    document.getElementById('successMessage').style.display = 'none';
+                    
+                    // Hide error message after 8 seconds
+                    setTimeout(() => {
+                        errorMsg.style.display = 'none';
+                    }, 8000);
+                })
+                .finally(function() {
+                    // Reset button state
+                    submitBtn.disabled = false;
+                    btnText.textContent = 'إرسال الرسالة';
+                    btnIcon.className = 'fas fa-paper-plane btn-icon';
+                });
+        });
+        
+        // Helper function to show error messages
+        function showError(elementId, message) {
+            const errorElement = document.getElementById(elementId);
+            errorElement.textContent = message;
+            errorElement.style.display = 'block';
+        }
+
+        // Close lightbox with Escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeLightbox();
+            }
+        });
+    </script>
+</body>
+</html>
